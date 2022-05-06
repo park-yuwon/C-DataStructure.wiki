@@ -14,7 +14,18 @@ Array, Linked List, Tree, Graph, Sorting and Searching
 ### 3. Height-balanced Tree: AVL, BST, RB Tree, T Tree, 2-3 Tree
 ### 4. Multi-degree Tree: Quad Tree
 ### 5. k-d Tree, Trie, ...
-### 6. Sorting Algorithms and Time Complexity
+### 6. Sorting Algorithms and Performace(Time/Space Complexity)
+0. Sorting
+    - Internal / External
+      - Internal Sort: general sorting
+      - External Sort: sorting between main memory and secondary memory
+    - In-place and Stable
+      - In-place Sort / Non In-place Sort: Need more memory or not
+      - Stable Sort / Unstable Sort: Keep elements in original position or not
+    - Advantages
+      - Fast join of multiple tables (in a relational database)
+      - Binary search (O(log2 n) performance)
+      - Speedy sequential search (that can stop in the middle of a search)
 1. Insertion Sort
 2. Selection Sort
 3. Merge Sort
