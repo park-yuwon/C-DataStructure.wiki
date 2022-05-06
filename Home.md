@@ -26,11 +26,34 @@ Array, Linked List, Tree, Graph, Sorting and Searching
       - Fast join of multiple tables (in a relational database)
       - Binary search (O(log2 n) performance)
       - Speedy sequential search (that can stop in the middle of a search)
-1. Insertion Sort
-2. Selection Sort
-3. Merge Sort
-4. Quick Sort
-5. Bubble Sort
-6. Heap Sort
-7. Counting Sort
-8. Radix Sort
+## 1. Insertion Sort
+- ![image](https://user-images.githubusercontent.com/77564623/167179635-0f22c4a0-a7ab-4e86-b4dc-3914980fd53b.png)
+- https://www.youtube.com/watch?v=OGzPmgsI-pQ&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=3
+
+## 2. Selection Sort
+- ![image](https://user-images.githubusercontent.com/77564623/167179971-d597c83e-1152-4bf6-a83e-64ce5b8eb378.png)
+- https://www.youtube.com/watch?v=xWBP4lzkoyM
+
+## 3. Merge Sort
+- ![image](https://user-images.githubusercontent.com/77564623/167180126-eeef7d51-8583-4bd1-a6c3-b8dd855d09e9.png)
+- https://www.youtube.com/watch?v=JSceec-wEyw&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=4
+
+## 4. Quick Sort
+- ![image](https://user-images.githubusercontent.com/77564623/167180742-1035b412-8af4-4eac-99c4-e0f3376a79a3.png)
+- https://www.youtube.com/watch?v=PgBzjlCcFvc&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=2
+
+## 5. Bubble Sort
+- 
+- https://www.youtube.com/watch?v=nmhjrI-aW5o&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=6
+
+## 6. Heap Sort
+-
+-
+
+## 7. Counting Sort
+-
+-
+
+## 8. Radix Sort
+-
+-
