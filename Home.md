@@ -61,6 +61,8 @@ Array, Linked List, Tree, Graph, Sorting and Searching
 
 ## 7. Counting Sort
 -
+![image](https://user-images.githubusercontent.com/77564623/168609593-04654476-2548-49a0-9cc5-10ae106cc891.png)
+
 -
 
 ## 8. Radix Sort
