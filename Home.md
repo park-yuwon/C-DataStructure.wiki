@@ -46,13 +46,14 @@ Array, Linked List, Tree, Graph, Sorting and Searching
 ## 3. Merge Sort
 - ![image](https://user-images.githubusercontent.com/77564623/167180126-eeef7d51-8583-4bd1-a6c3-b8dd855d09e9.png)
 - https://www.youtube.com/watch?v=JSceec-wEyw&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=4
+- https://www.geeksforgeeks.org/merge-sort/
 
 ## 4. Quick Sort
 - ![image](https://user-images.githubusercontent.com/77564623/167180742-1035b412-8af4-4eac-99c4-e0f3376a79a3.png)
 - https://www.youtube.com/watch?v=PgBzjlCcFvc&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=2
 
 ## 5. Bubble Sort
-- 
+- https://www.geeksforgeeks.org/bubble-sort/
 - https://www.youtube.com/watch?v=nmhjrI-aW5o&list=PLqM7alHXFySHrGIxeBOo4-mKO4H8j2knW&index=6
 
 ## 6. Heap Sort
